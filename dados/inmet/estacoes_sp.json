@@ -1,5 +1,5 @@
 {
- "fonte": "Pacotes históricos do INMET (portal.inmet.gov.br/dadoshistoricos), atualizado em 2026-11-30T20:10:23-03:00",
+ "fonte": "Pacotes históricos do INMET (portal.inmet.gov.br/dadoshistoricos), atualizado em 2026-12-07T20:06:41-03:00",
  "estacoes": [
   {
    "codigo": "A736",
@@ -10,7 +10,7 @@
    "alt": 525.44,
    "fundacao": "2007-11-13",
    "inicio_dados": "2007-11-14",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A725",
@@ -21,7 +21,7 @@
    "alt": 776.36,
    "fundacao": "2006-09-22",
    "inicio_dados": "2006-09-29",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A741",
@@ -32,7 +32,7 @@
    "alt": 533.68,
    "fundacao": "2008-04-24",
    "inicio_dados": "2008-04-30",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A746",
@@ -43,7 +43,7 @@
    "alt": 659.89,
    "fundacao": "2008-07-03",
    "inicio_dados": "2008-07-04",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A748",
@@ -54,7 +54,7 @@
    "alt": 534.36,
    "fundacao": "2010-06-19",
    "inicio_dados": "2010-06-23",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A755",
@@ -76,7 +76,7 @@
    "alt": 636.17,
    "fundacao": "2001-08-30",
    "inicio_dados": "2001-08-31",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A764",
@@ -87,7 +87,7 @@
    "alt": 542.0,
    "fundacao": "2016-10-27",
    "inicio_dados": "2016-11-01",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A765",
@@ -98,7 +98,7 @@
    "alt": 5.0,
    "fundacao": "2017-02-01",
    "inicio_dados": "2017-02-02",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A744",
@@ -109,7 +109,7 @@
    "alt": 891.0,
    "fundacao": "2017-12-20",
    "inicio_dados": "2017-12-20",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A773",
@@ -131,7 +131,7 @@
    "alt": 586.0,
    "fundacao": "2017-10-20",
    "inicio_dados": "2017-10-21",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A706",
@@ -142,7 +142,7 @@
    "alt": 1662.95,
    "fundacao": "2002-03-13",
    "inicio_dados": "2002-03-30",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A738",
@@ -153,7 +153,7 @@
    "alt": 734.15,
    "fundacao": "2007-06-25",
    "inicio_dados": "2007-06-28",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A762",
@@ -175,7 +175,7 @@
    "alt": 1002.74,
    "fundacao": "2002-12-12",
    "inicio_dados": "2002-12-12",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A737",
@@ -186,7 +186,7 @@
    "alt": 496.75,
    "fundacao": "2007-11-09",
    "inicio_dados": "2007-11-10",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A712",
@@ -197,7 +197,7 @@
    "alt": 2.7,
    "fundacao": "2006-07-20",
    "inicio_dados": "2006-07-20",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A713",
@@ -208,7 +208,7 @@
    "alt": 609.33,
    "fundacao": "2006-08-22",
    "inicio_dados": "2006-08-22",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A714",
@@ -219,7 +219,7 @@
    "alt": 743.33,
    "fundacao": "2006-07-25",
    "inicio_dados": "2006-07-28",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A739",
@@ -230,7 +230,7 @@
    "alt": 634.89,
    "fundacao": "2007-11-05",
    "inicio_dados": "2008-01-19",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A753",
@@ -241,7 +241,7 @@
    "alt": 610.58,
    "fundacao": "2008-07-17",
    "inicio_dados": "2008-07-19",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A733",
@@ -252,7 +252,7 @@
    "alt": 460.44,
    "fundacao": "2007-08-22",
    "inicio_dados": "2007-08-26",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A735",
@@ -263,7 +263,7 @@
    "alt": 408.35,
    "fundacao": "2007-09-03",
    "inicio_dados": "2007-09-30",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A727",
@@ -285,7 +285,7 @@
    "alt": 660.0,
    "fundacao": "2017-05-15",
    "inicio_dados": "2017-05-17",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A716",
@@ -296,7 +296,7 @@
    "alt": 500.0,
    "fundacao": "2006-08-29",
    "inicio_dados": "2006-08-31",
-   "fim_dados": "2026-02-09"
+   "fim_dados": "2026-02-18"
   },
   {
    "codigo": "A726",
@@ -307,7 +307,7 @@
    "alt": 566.46,
    "fundacao": "2006-09-26",
    "inicio_dados": "2006-09-26",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A747",
@@ -318,7 +318,7 @@
    "alt": 544.0,
    "fundacao": "2008-04-22",
    "inicio_dados": "2008-04-22",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A707",
@@ -329,7 +329,7 @@
    "alt": 431.92,
    "fundacao": "2003-02-04",
    "inicio_dados": "2003-02-04",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A718",
@@ -340,7 +340,7 @@
    "alt": 398.75,
    "fundacao": "2006-09-01",
    "inicio_dados": "2006-09-02",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A766",
@@ -362,7 +362,7 @@
    "alt": 859.29,
    "fundacao": "2006-09-04",
    "inicio_dados": "2006-09-07",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A740",
@@ -373,7 +373,7 @@
    "alt": 874.0,
    "fundacao": "2007-11-01",
    "inicio_dados": "2007-11-05",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A715",
@@ -384,7 +384,7 @@
    "alt": 710.0,
    "fundacao": "2006-08-15",
    "inicio_dados": "2006-08-16",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A771",
@@ -395,7 +395,7 @@
    "alt": 771.0,
    "fundacao": "2018-03-14",
    "inicio_dados": "2018-03-16",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-29"
   },
   {
    "codigo": "A701",
@@ -406,14 +406,14 @@
    "alt": 785.64,
    "fundacao": "2006-07-25",
    "inicio_dados": "2006-07-26",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A767",
    "nome": "SAO SEBASTIAO",
    "uf": "SP",
-   "lat": -23.81083333,
-   "lon": -45.4025,
+   "lat": -23.810722,
+   "lon": -45.402528,
    "alt": 24.0,
    "fundacao": "2017-10-25",
    "inicio_dados": "2017-10-31",
@@ -428,7 +428,7 @@
    "alt": 620.0,
    "fundacao": "2019-07-03",
    "inicio_dados": "2019-07-04",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A728",
@@ -439,7 +439,7 @@
    "alt": 582.26,
    "fundacao": "2006-12-20",
    "inicio_dados": "2006-12-21",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-30"
   },
   {
    "codigo": "A768",
@@ -450,7 +450,7 @@
    "alt": 498.0,
    "fundacao": "2017-05-12",
    "inicio_dados": "2017-05-13",
-   "fim_dados": "2026-10-31"
+   "fim_dados": "2026-11-29"
   },
   {
    "codigo": "A734",
@@ -467,8 +467,8 @@
    "codigo": "A729",
    "nome": "VOTUPORANGA",
    "uf": "SP",
-   "lat": -20.40333333,
-   "lon": -49.96611111,
+   "lat": -20.403221,
+   "lon": -49.966031,
    "alt": 510.37,
    "fundacao": "2006-12-04",
    "inicio_dados": "2006-12-09",
